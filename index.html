@@ -12,6 +12,9 @@
 <meta property="og:image" content="https://deneshponnuru.github.io/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Mr+Dafoe&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap">
 <style>
@@ -87,7 +90,7 @@ nav.ink{color:var(--night)}nav.sun{background:var(--gold)}nav a{text-decoration:
  </div></div></section>
 
 <style>
-#work{height:620vh}#work .pin{background:linear-gradient(#0b1539,#050a1f 62%,#0f1b47 62.2%,#060b22)}
+#work{height:720vh}#work .pin{background:linear-gradient(#0b1539,#050a1f 62%,#0f1b47 62.2%,#060b22)}
 #work h2{position:absolute;left:var(--g);top:84px;font-size:clamp(30px,3.6vw,52px)}
 #flow text:not([font-family^=Mr]),.belt text:not([font-family^=Mr]){font-family:var(--head)}#flow{position:absolute;left:50%;top:20.5%;width:min(74vw,680px,63svh);aspect-ratio:400/260;translate:-50% 0;perspective:1300px;transform-style:preserve-3d}
 #flow div{position:absolute;inset:0;border-radius:16px;overflow:hidden;-webkit-box-reflect:below 5px linear-gradient(transparent 62%,#0007);will-change:transform}#flow svg{display:block;width:100%;height:100%}
@@ -106,7 +109,8 @@ nav.ink{color:var(--night)}nav.sun{background:var(--gold)}nav a{text-decoration:
 .js .in{opacity:.12;transform:translateX(50px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1)}.js .in.on{opacity:1;transform:none}
 @media(max-width:760px){#rule>div{grid-template-columns:minmax(0,1fr);gap:50px}#rule .l{position:static}}
 </style>
-<dialog id="big" aria-label="Certificate"><img src="cert-award.webp" alt=""><button type="button">Close</button></dialog>
+<style>#reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;width:min(94vw,1180px,calc(74svh*1.6));border-radius:14px;scrollbar-width:none}#reel::-webkit-scrollbar{display:none}#reel[hidden]{display:none}#big #reel img{flex:none;width:50%;height:auto;max-width:none;max-height:none;aspect-ratio:4/5;border:0;border-radius:0;margin-right:-.5px;scroll-snap-align:start;background:#22090f}#big .row{display:flex;justify-content:center;gap:12px}#big .row button{margin:16px 0 0}#big .row .step{min-width:56px;padding:0 18px}#big .row .step:disabled{opacity:.35;cursor:default}#big .step[hidden]{display:none}@media(max-width:760px){#reel{width:min(92vw,calc(74svh*.8))}#big #reel img{width:100%}}</style>
+<dialog id="big" aria-label="Certificate"><img src="cert-award.webp" alt=""><div id="reel" tabindex="0" hidden></div><div class="row"><button type="button" class="step" aria-label="Previous slide" hidden>&larr;</button><button type="button" class="shut">Close</button><button type="button" class="step" aria-label="Next slide" hidden>&rarr;</button></div></dialog>
 <section id="rule"><div><div class="l"><h2>AI does the prep. I have the conversations.</h2><p>That is my one rule. I built my own AI sales agent over a weekend, and this is how we split the work.</p></div>
 <ol><li class="in"><h3>It researches</h3><p>Reads company websites and sorts a target market into priority tiers.</p></li><li class="in"><h3>It finds the right people</h3><p>Picks out who actually owns the problem.</p></li><li class="in"><h3>It drafts the first note</h3><p>A conversation starter, never a pitch.</p></li><li class="in"><h3>I approve every word</h3><p>Nothing goes out without me.</p></li><li class="in"><h3>I take the call</h3><p>Prepared, on time, and there to listen.</p></li></ol></div></section>
 
@@ -194,6 +198,8 @@ const svg=(bg,x)=>`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slic
 const T=(x,y,s,f,t,o='')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${f}" font-family="Newsreader,Georgia,serif" ${o}>${t}</text>`;
 // ---- your content: [when, title, story, picture] ----
 const WORK=[
+['2027','MY LIFE OS, my own app','One app for my work, habits and goals, on my phone and laptop. I built it with AI, and I was my own most difficult client.',
+ svg('#22090f','<image href="life-os.webp" width="400" height="260" preserveAspectRatio="xMidYMid slice"/>'),'life-os',9],
 ['2026','The AI sales agent I built','I built it over a weekend. It finds the right people, reads up on them and writes a first note. I approve every word, then I take the meeting.',
  svg('#2a070d',`<path d="M50 122H350" stroke="#7a1424" stroke-width="8" stroke-linecap="round"/><path class="route" d="M50 122H350" stroke="#f2dfc6" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>${T(200,52,25,'#fff','Meet my AI sales agent','text-anchor="middle"')}${[['Find','<circle cx="-3" cy="-3" r="9" fill="none"/><path d="M4 4l8 8"/>'],['Research','<path d="M-11-10h9q2 0 2 2v18q0-2-2-2h-9ZM11-10H2q-2 0-2 2v18q0-2 2-2h9Z" fill="none"/>'],['Write','<path d="M-10 11l3-9L6-11l6 6L-1 8Z" fill="none"/>'],['I approve','<path d="M-10 0l7 8L11-8" fill="none"/>'],['Meeting','<rect x="-11" y="-9" width="22" height="20" rx="3" fill="none"/><path d="M-11-2h22M-5-13v6M5-13v6" fill="none"/>']].map(([l,ic],i)=>{const me=i===3;return`<g transform="translate(${50+i*75} 122)"><g class="${me?'cup2':''}"><circle r="${me?33:27}" fill="${me?'#f2dfc6':'#a01426'}"/><g stroke="${me?'#7a0f1e':'#fff'}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${ic}</g></g><text class="lab" y="60" text-anchor="middle" font-size="15.5" fill="${me?'#f2dfc6':'#fff'}">${l}</text></g>`}).join('')}<text class="lab" x="200" y="228" text-anchor="middle" font-size="15.5" fill="#e6b199">Nothing goes out without my yes</text>`)],
 ['2026','Excellence in Progress award','Given at Pattem Digital\'s 8th anniversary, for consistent growth, dedication and craft mastery.',
@@ -219,7 +225,7 @@ $('#reach').innerHTML=REACH.map(([l,t,u])=>`<div><dt>${l}</dt>${t?`<dd>${u?`<a h
 $$('#reach button').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch{b.textContent='Select text'}setTimeout(()=>b.textContent='Copy',1800)}));
 $('#belt').innerHTML=[0,1].map(z=>[1,0,3,4,2,5].map((i,n)=>`<div style="--n:${z*6+n}">${WORK[i][3]}</div>`).join('')).join('');
 $('#flow').innerHTML=WORK.map(w=>`<div>${w[3]}</div>`).join('');
-$('#caps').innerHTML=WORK.map(w=>`<article><div><span>${w[0]}</span><h3>${w[1]}</h3></div><div><p>${w[2]}</p>${w[4]?`<button type="button" data-img="${w[4]}" data-alt="${w[1]} certificate">View certificate</button>`:''}</div></article>`).join('');
+$('#caps').innerHTML=WORK.map(w=>`<article><div><span>${w[0]}</span><h3>${w[1]}</h3></div><div><p>${w[2]}</p>${w[5]?`<button type="button" data-reel="${w[4]}" data-n="${w[5]}" data-alt="${w[1]}">See the story</button>`:w[4]?`<button type="button" data-img="${w[4]}" data-alt="${w[1]} certificate">View certificate</button>`:''}</div></article>`).join('');
 $('#stops').innerHTML=YEARS.map(y=>`<article><span>${y[1]}</span><h3>${y[2]}</h3><p>${y[3]}</p></article>`).join('');
 $('#dial').insertAdjacentHTML('beforeend',YEARS.map(()=>'<i></i>').join(''));
 const PAL=[['#b3182c','#fff'],['#6e0f1d','#fff'],['#3b161c','#fff6ea']];
@@ -329,7 +335,12 @@ const seen=new IntersectionObserver(([e])=>{const was=live;live=e.isIntersecting
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{rootMargin:'0px 0px -22% 0px'});$$('.in').forEach(e=>io.observe(e));
 let lw=innerWidth;addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{lay();draw(cur);if(innerWidth!==lw){lw=innerWidth;if(B.length)drop()}});document.fonts?.ready.then(()=>{lay();draw(cur)});lay();draw(cur);
 }
-{const D=$('#big'),I=D.querySelector('img');$('#caps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;I.src=b.dataset.img;I.alt=b.dataset.alt;D.showModal()});D.addEventListener('click',e=>{if(e.target!==I)D.close()})}
+{const D=$('#big'),I=D.querySelector('img'),L=$('#reel'),[bk,fw]=$$('#big .step'),step=()=>L.firstElementChild.offsetWidth,ends=()=>{bk.disabled=L.scrollLeft<4;fw.disabled=L.scrollLeft>L.scrollWidth-L.clientWidth-4};
+$('#caps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n||0;I.hidden=!!n;I.style.display=n?'none':'';L.hidden=bk.hidden=fw.hidden=!n;D.setAttribute('aria-label',n?b.dataset.alt:'Certificate');
+ if(n){if(!L.children.length)L.innerHTML=Array.from({length:n},(_,i)=>`<img src="${b.dataset.reel}-${i+1}.webp" width="1080" height="1350" alt="${b.dataset.alt}, slide ${i+1} of ${n}">`).join('')}else{I.src=b.dataset.img;I.alt=b.dataset.alt}
+ D.showModal();if(n){L.scrollLeft=0;ends();L.focus()}});
+const go=d=>L.scrollBy({left:d*step(),behavior:'smooth'});bk.onclick=()=>go(-1);fw.onclick=()=>go(1);L.addEventListener('scroll',ends,{passive:true});
+D.addEventListener('click',e=>{if(e.target===D||e.target.closest('.shut'))D.close()})}
 // in-page links: jump to where each scene is set
 $$('nav a,#top .btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:$(a.getAttribute('href')).offsetTop+2,behavior:'instant'})}));
 }</script>
